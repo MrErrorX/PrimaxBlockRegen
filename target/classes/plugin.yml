@@ -1,0 +1,21 @@
+name: PrimaxBlockRegen
+version: '1.0.0'
+main: com.primaxstudios.primaxBlockRegen
+api-version: '1.19'
+authors: [MrErrorX, Primax Studios]
+description: A simple block regeneration plugin.
+
+commands:
+  blockregen:
+    description: Main command for PrimaxBlockRegen
+    usage: /<command> [reload|help]
+    aliases: [br, bregen]
+
+permissions:
+  primaxblockregen.reload:
+    description: Allows reloading the plugin configuration
+    default: op
+  primaxblockregen.bypass:
+    description: Allows bypassing block protection
+    default: op
+

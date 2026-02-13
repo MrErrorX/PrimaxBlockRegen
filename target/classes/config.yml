@@ -1,0 +1,99 @@
+# PrimaxBlockRegen Configuration File
+# World name where the plugin should be active
+world-name: "spawn"
+
+# Regeneration times (in seconds)
+regen-times:
+  # Ores
+  coal_ore: 30
+  deepslate_coal_ore: 30
+  iron_ore: 45
+  deepslate_iron_ore: 45
+  gold_ore: 60
+  deepslate_gold_ore: 60
+  diamond_ore: 120
+  deepslate_diamond_ore: 120
+  emerald_ore: 120
+  deepslate_emerald_ore: 120
+  lapis_ore: 45
+  deepslate_lapis_ore: 45
+  redstone_ore: 60
+  deepslate_redstone_ore: 60
+  copper_ore: 40
+  deepslate_copper_ore: 40
+  nether_gold_ore: 50
+  nether_quartz_ore: 40
+
+  # Logs
+  oak_log: 20
+  spruce_log: 20
+  birch_log: 20
+  jungle_log: 20
+  acacia_log: 20
+  dark_oak_log: 20
+  mangrove_log: 20
+  cherry_log: 20
+  crimson_stem: 20
+  warped_stem: 20
+
+  # Crops
+  wheat: 15
+  carrots: 15
+  potatoes: 15
+  beetroots: 15
+  nether_wart: 20
+  cocoa: 18
+
+# Enable cobblestone placeholder for ores (true = cobblestone, false = air)
+enable-cobble:
+  coal_ore: true
+  deepslate_coal_ore: true
+  iron_ore: true
+  deepslate_iron_ore: true
+  gold_ore: true
+  deepslate_gold_ore: true
+  diamond_ore: true
+  deepslate_diamond_ore: true
+  emerald_ore: true
+  deepslate_emerald_ore: true
+  lapis_ore: true
+  deepslate_lapis_ore: true
+  redstone_ore: true
+  deepslate_redstone_ore: true
+  copper_ore: true
+  deepslate_copper_ore: true
+  nether_gold_ore: true
+  nether_quartz_ore: true
+
+  # Logs (if false, they turn air immediately)
+  oak_log: false
+  spruce_log: false
+  birch_log: false
+  jungle_log: false
+  acacia_log: false
+  dark_oak_log: false
+  mangrove_log: false
+  cherry_log: false
+  crimson_stem: false
+  warped_stem: false
+
+  # Crops (if false, they turn air immediately)
+  wheat: false
+  carrots: false
+  potatoes: false
+  beetroots: false
+  nether_wart: false
+  cocoa: false
+
+# Drop items directly to inventory
+direct-to-inventory: true
+
+# Messages
+messages:
+  plugin-enabled: "&a[PrimaxBlockRegen] &7Plugin has been enabled!"
+  plugin-disabled: "&c[PrimaxBlockRegen] &7Plugin has been disabled!"
+  block-regenerated: "&7Block regenerated at &e{location}"
+  no-permission: "&cYou don't have permission to break blocks here!"
+  config-reloaded: "&a[PrimaxBlockRegen] &7Configuration reloaded!"
+  block-will-regen: "&7This block will regenerate in &e{time} &7seconds!"
+

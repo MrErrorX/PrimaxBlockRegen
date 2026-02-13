@@ -1,0 +1,7 @@
+com\primaxstudios\config\ConfigManager.class
+com\primaxstudios\listener\BlockBreakListener$1.class
+com\primaxstudios\command\BlockRegenCommand.class
+com\primaxstudios\manager\RegenManager.class
+com\primaxstudios\primaxBlockRegen.class
+com\primaxstudios\model\BlockRegenData.class
+com\primaxstudios\listener\BlockBreakListener.class
